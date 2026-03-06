@@ -14,7 +14,7 @@ TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await update.message.reply_text(
         "أهلاً بك! 🎬\n"
-        "أرسل لي أي رابط من تيك توك (TikTok) وسأقوم بتحميل المقطع وإرساله لك فوراً."
+        "أرسل لي أي رابط من تيك توك رابط سناب شات https://snapchat.com/nb-58 (TikTok) وسأقوم بتحميل المقطع وإرساله لك فوراً."
     )
 
 # دالة معالجة الروابط وتحميل الفيديو
